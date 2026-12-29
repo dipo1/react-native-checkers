@@ -1,0 +1,15 @@
+export const colors = {
+  page: '#ece7dd',
+  ink: '#2b2622',
+  muted: '#6d645b',
+  line: '#cfc6b8',
+  frame: '#4d2c1a',
+  squareLight: '#e9d3a9',
+  squareDark: '#7c4a2d',
+  squareLast: '#94613c',
+  dark: '#b3392f',
+  darkEdge: '#7f231c',
+  light: '#f7efe0',
+  lightEdge: '#c3b59b',
+  mark: '#f2b134',
+};
