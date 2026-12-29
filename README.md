@@ -2,6 +2,8 @@
 
 Checkers for Android, iOS and the web, built with React Native, Expo and TypeScript. It is the mobile sibling of [checkers-js](https://github.com/dipo1/checkers-js).
 
+**Play it in a browser:** https://dipo1.github.io/react-native-checkers/
+
 - English draughts: compulsory captures, multiple jumps, kings, draws
 - Play against the computer on three levels, or against a person on the same phone
 - Pieces glide along every square of a multiple jump
